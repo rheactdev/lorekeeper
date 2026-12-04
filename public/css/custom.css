@@ -8,16 +8,16 @@
 /* Use http://scg.ar-ch.org/ for generating colour variations! */
 @charset "UTF-8";
 :root {
-	--blue: #5476b3;
-	--blue-100: #e1e7f2;
-	--blue-200: #becbe2;
-	--blue-300: #9bafd2;
-	--blue-400: #7792c3;
-	--blue-500: #5476b3;
-	--blue-600: #415e93;
-	--blue-700: #32486f;
-	--blue-800: #22314c;
-	--blue-900: #121a29;
+	--blue: #b18cff; /* site accent (was #5476b3) */
+	--blue-100: #f3eeff;
+	--blue-200: #e4d7ff;
+	--blue-300: #d4c0ff;
+	--blue-400: #c2a5ff;
+	--blue-500: #b18cff;
+	--blue-600: #8e70cc;
+	--blue-700: #6a5499;
+	--blue-800: #473866;
+	--blue-900: #271f38;
 
 	--indigo: #5a4c72;
 	--indigo-100: #f8f7f9;
@@ -125,9 +125,9 @@
 	--gray-400: #ced4da;
 	--gray-500: #adb5bd;
 	--gray-600: #6c757d;
-	--gray-700: #495057;
-	--gray-800: #343a40;
-	--gray-900: #212529;
+	--gray-700: #3a3a3a; /* was #495057 */
+	--gray-800: #292929; /* content background (was #343a40) */
+	--gray-900: #1f1f1f; /* cards, tables (was #212529) */
 	--black: #000;
 
 	--primary: var(--blue);
@@ -137,7 +137,7 @@
 	--warning: var(--yellow);
 	--danger: var(--red);
 	--light: var(--gray-500);
-	--dark: #151618;
+	--dark: #1a1a1a; /* navbar, card headers (was #151618) */
 	--breakpoint-xs: 0;
 	--breakpoint-sm: 576px;
 	--breakpoint-md: 768px;
@@ -2779,120 +2779,147 @@ h1 a, h2 a, h3 a, h4 a, h5 a, a.h1, a.h2, a.h3, a.h4, a.h5 { color: var(--gray-6
     border-color: var(--gray-700) !important;
 }
 
+
 /****************************************************************
- * iA Writer fonts (Mono, Duo, Quattro) by Information Architects
- * SIL Open Font License 1.1 - see /fonts/ia-writer/LICENSE.md
- ****************************************************************/
+* SITE CUSTOMISATION: palette, fonts, pattern background
+* Accent #b18cff | content #292929 | text #dde6ed
+* Fonts: Lato (text) and Poppins 600 (headings), loaded via Google Fonts
+* Pattern: /css/img/prism.png
+****************************************************************/
 
-@font-face {
-	font-family: 'iA Writer Mono';
-	src: url('../fonts/ia-writer/iAWriterMonoS-Regular.woff2') format('woff2');
-	font-style: normal;
-	font-weight: 400;
-	font-display: swap;
+:root {
+	--site-primary: #b18cff;
+	--site-primary-light: #d4c0ff;
+	--site-content: #292929;
+	--site-text: #dde6ed;
+	--site-muted: #9aa5ae;
+	--site-on-primary: #1a1a1a; /* dark text on the accent: white on it is too faint to read */
 }
 
-@font-face {
-	font-family: 'iA Writer Mono';
-	src: url('../fonts/ia-writer/iAWriterMonoS-Italic.woff2') format('woff2');
-	font-style: italic;
-	font-weight: 400;
-	font-display: swap;
-}
-
-@font-face {
-	font-family: 'iA Writer Mono';
-	src: url('../fonts/ia-writer/iAWriterMonoS-Bold.woff2') format('woff2');
-	font-style: normal;
-	font-weight: 700;
-	font-display: swap;
-}
-
-@font-face {
-	font-family: 'iA Writer Mono';
-	src: url('../fonts/ia-writer/iAWriterMonoS-BoldItalic.woff2') format('woff2');
-	font-style: italic;
-	font-weight: 700;
-	font-display: swap;
-}
-
-@font-face {
-	font-family: 'iA Writer Duo';
-	src: url('../fonts/ia-writer/iAWriterDuoS-Regular.woff2') format('woff2');
-	font-style: normal;
-	font-weight: 400;
-	font-display: swap;
-}
-
-@font-face {
-	font-family: 'iA Writer Duo';
-	src: url('../fonts/ia-writer/iAWriterDuoS-Italic.woff2') format('woff2');
-	font-style: italic;
-	font-weight: 400;
-	font-display: swap;
-}
-
-@font-face {
-	font-family: 'iA Writer Duo';
-	src: url('../fonts/ia-writer/iAWriterDuoS-Bold.woff2') format('woff2');
-	font-style: normal;
-	font-weight: 700;
-	font-display: swap;
-}
-
-@font-face {
-	font-family: 'iA Writer Duo';
-	src: url('../fonts/ia-writer/iAWriterDuoS-BoldItalic.woff2') format('woff2');
-	font-style: italic;
-	font-weight: 700;
-	font-display: swap;
-}
-
-@font-face {
-	font-family: 'iA Writer Quattro';
-	src: url('../fonts/ia-writer/iAWriterQuattroS-Regular.woff2') format('woff2');
-	font-style: normal;
-	font-weight: 400;
-	font-display: swap;
-}
-
-@font-face {
-	font-family: 'iA Writer Quattro';
-	src: url('../fonts/ia-writer/iAWriterQuattroS-Italic.woff2') format('woff2');
-	font-style: italic;
-	font-weight: 400;
-	font-display: swap;
-}
-
-@font-face {
-	font-family: 'iA Writer Quattro';
-	src: url('../fonts/ia-writer/iAWriterQuattroS-Bold.woff2') format('woff2');
-	font-style: normal;
-	font-weight: 700;
-	font-display: swap;
-}
-
-@font-face {
-	font-family: 'iA Writer Quattro';
-	src: url('../fonts/ia-writer/iAWriterQuattroS-BoldItalic.woff2') format('woff2');
-	font-style: italic;
-	font-weight: 700;
-	font-display: swap;
-}
-
-/* Body text: Quattro */
+/* Base text */
 body {
-	font-family: 'iA Writer Quattro', system-ui, sans-serif;
+	color: var(--site-text);
+	font-family: 'Lato', sans-serif;
 }
 
-/* Headings and site title: Duo */
+::selection {
+	background: rgba(177, 140, 255, 0.35);
+	color: #fff;
+}
+
+/* Pattern behind everything, content sections on top */
+#app {
+	background: #343434 url('img/prism.png') repeat;
+}
+
+.main-content,
+.sidebar ul li {
+	background-color: var(--site-content);
+}
+
+/* Headings: Poppins SemiBold */
 h1, h2, h3, h4, h5, h6,
-.h1, .h2, .h3, .h4, .h5, .h6,
-.navbar-brand {
-	font-family: 'iA Writer Duo', system-ui, sans-serif;
+.h1, .h2, .h3, .h4, .h5, .h6 {
+	font-family: 'Poppins', sans-serif;
+	font-weight: 600;
+	color: var(--site-text);
 }
 
-/* Code and monospaced text: Mono */
-code, kbd, pre, samp {
-	font-family: 'iA Writer Mono', ui-monospace, monospace;
+/* Navbar and sidebar labels (Lorekeeper asks for Roboto Condensed but never loads it) */
+.navbar .navbar-brand,
+.navbar .nav-item,
+.sidebar .sidebar-header,
+.sidebar .sidebar-header a,
+.sidebar .sidebar-section .sidebar-section-header {
+	font-family: 'Poppins', sans-serif;
+	font-weight: 600;
+}
+
+.sidebar a {
+	font-family: 'Lato', sans-serif;
+}
+
+/* Links */
+a {
+	color: var(--site-primary);
+}
+
+a:hover,
+a:focus {
+	color: var(--site-primary-light);
+}
+
+h1 a, h2 a, h3 a, h4 a, h5 a,
+a.h1, a.h2, a.h3, a.h4, a.h5 {
+	color: inherit;
+}
+
+h1 a:hover, h2 a:hover, h3 a:hover, h4 a:hover, h5 a:hover {
+	color: var(--site-primary);
+}
+
+/* Sidebar */
+.sidebar .sidebar-header {
+	background-color: var(--site-primary);
+}
+
+.sidebar .sidebar-header a,
+.sidebar .sidebar-header a:hover {
+	color: var(--site-on-primary);
+}
+
+.sidebar a.active,
+.sidebar a.active:hover {
+	color: var(--site-on-primary);
+	background-color: var(--site-primary);
+}
+
+/* Readable text on accent backgrounds */
+.btn-primary,
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary.focus,
+.btn-primary:not(:disabled):not(.disabled):active,
+.btn-primary:not(:disabled):not(.disabled).active,
+.show > .btn-primary.dropdown-toggle,
+.btn-outline-primary:hover,
+.btn-outline-primary:not(:disabled):not(.disabled):active,
+.badge-primary,
+a.badge-primary:hover,
+a.badge-primary:focus,
+.nav-pills .nav-link.active,
+.nav-pills .show > .nav-link,
+.page-item.active .page-link,
+.list-group-item.active,
+.dropdown-item.active,
+.dropdown-item:active,
+.progress-bar {
+	color: var(--site-on-primary);
+}
+
+.btn-primary:focus,
+.btn-primary.focus,
+.btn-outline-primary:focus,
+.btn-outline-primary.focus,
+.btn-primary:not(:disabled):not(.disabled):active:focus {
+	box-shadow: 0 0 0 0.2rem rgba(177, 140, 255, 0.4);
+}
+
+/* Info alerts (used for "new news/sales post" notices) */
+.alert-info {
+	color: var(--site-text);
+	background-color: rgba(177, 140, 255, 0.12);
+	border-color: rgba(177, 140, 255, 0.45);
+}
+
+.alert-info a,
+.alert-info .alert-link {
+	color: var(--site-primary);
+}
+
+/* Muted text: the theme's grey is too faint on #292929 */
+.text-muted,
+.breadcrumb-item.active,
+.site-footer .copyright {
+	color: var(--site-muted) !important;
 }
