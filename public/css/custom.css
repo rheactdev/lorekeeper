@@ -2809,7 +2809,7 @@ body {
 
 /* Pattern behind everything, content sections on top */
 #app {
-	background: #343434 url('img/prism.png') repeat;
+	background: #343434 url('images/prism.png') repeat;
 }
 
 .main-content,
