@@ -1,23 +1,23 @@
 /****************************************************************
-* GENERIC DARK MODE
-* Theme by Preimpression (https://preimpression.art/)
-* Free To Use
-*
-****************************************************************/
+ * GENERIC DARK MODE
+ * Theme by Preimpression (https://preimpression.art/)
+ * Free To Use
+ *
+ ****************************************************************/
 
 /* Use http://scg.ar-ch.org/ for generating colour variations! */
 @charset "UTF-8";
 :root {
-	--blue: #b18cff; /* site accent (was #5476b3) */
-	--blue-100: #f3eeff;
-	--blue-200: #e4d7ff;
-	--blue-300: #d4c0ff;
-	--blue-400: #c2a5ff;
-	--blue-500: #b18cff;
-	--blue-600: #8e70cc;
-	--blue-700: #6a5499;
-	--blue-800: #473866;
-	--blue-900: #271f38;
+	--blue: #2dd5c4;
+	--blue-100: #e0f9f6;
+	--blue-200: #b6f0ea;
+	--blue-300: #8ce8df;
+	--blue-400: #5bded1;
+	--blue-500: #2dd5c4;
+	--blue-600: #24aa9d;
+	--blue-700: #1b8076;
+	--blue-800: #12554e;
+	--blue-900: #0a2f2b;
 
 	--indigo: #5a4c72;
 	--indigo-100: #f8f7f9;
@@ -145,7 +145,6 @@
 	--breakpoint-xl: 1200px;
 }
 
-
 html {
 	-webkit-text-size-adjust: 100%;
 	-webkit-tap-highlight-color: var(--dark);
@@ -162,9 +161,6 @@ a {
 a:hover {
 	color: var(--blue-800);
 }
-
-
-
 
 caption {
 	color: var(--gray-600);
@@ -210,7 +206,7 @@ pre {
 	border-bottom: 2px solid var(--gray-800);
 }
 
-.table tbody+tbody {
+.table tbody + tbody {
 	border-top: 2px solid var(--gray-800);
 }
 
@@ -229,19 +225,19 @@ pre {
 
 .table-hover tbody tr:hover {
 	color: var(--gray-900);
-	background-color: rgba(0,0,0, 0.075);
+	background-color: rgba(0, 0, 0, 0.075);
 }
 
 .table-primary,
-.table-primary>th,
-.table-primary>td {
+.table-primary > th,
+.table-primary > td {
 	background-color: var(--gray-100);
 }
 
 .table-primary th,
 .table-primary td,
 .table-primary thead th,
-.table-primary tbody+tbody {
+.table-primary tbody + tbody {
 	border-color: var(--gray-200);
 }
 
@@ -249,21 +245,21 @@ pre {
 	background-color: var(--gray-200);
 }
 
-.table-hover .table-primary:hover>td,
-.table-hover .table-primary:hover>th {
+.table-hover .table-primary:hover > td,
+.table-hover .table-primary:hover > th {
 	background-color: var(--gray-200);
 }
 
 .table-secondary,
-.table-secondary>th,
-.table-secondary>td {
+.table-secondary > th,
+.table-secondary > td {
 	background-color: var(--secondary);
 }
 
 .table-secondary th,
 .table-secondary td,
 .table-secondary thead th,
-.table-secondary tbody+tbody {
+.table-secondary tbody + tbody {
 	border-color: var(--secondary);
 }
 
@@ -271,21 +267,21 @@ pre {
 	background-color: var(--gray-300);
 }
 
-.table-hover .table-secondary:hover>td,
-.table-hover .table-secondary:hover>th {
+.table-hover .table-secondary:hover > td,
+.table-hover .table-secondary:hover > th {
 	background-color: var(--gray-300);
 }
 
 .table-success,
-.table-success>th,
-.table-success>td {
+.table-success > th,
+.table-success > td {
 	background-color: var(--green-400);
 }
 
 .table-success th,
 .table-success td,
 .table-success thead th,
-.table-success tbody+tbody {
+.table-success tbody + tbody {
 	border-color: var(--green-500);
 }
 
@@ -293,21 +289,21 @@ pre {
 	background-color: var(--green-400);
 }
 
-.table-hover .table-success:hover>td,
-.table-hover .table-success:hover>th {
+.table-hover .table-success:hover > td,
+.table-hover .table-success:hover > th {
 	background-color: var(--green-400);
 }
 
 .table-info,
-.table-info>th,
-.table-info>td {
+.table-info > th,
+.table-info > td {
 	background-color: var(--blue-300);
 }
 
 .table-info th,
 .table-info td,
 .table-info thead th,
-.table-info tbody+tbody {
+.table-info tbody + tbody {
 	border-color: var(--blue-400);
 }
 
@@ -315,21 +311,21 @@ pre {
 	background-color: var(--blue-300);
 }
 
-.table-hover .table-info:hover>td,
-.table-hover .table-info:hover>th {
+.table-hover .table-info:hover > td,
+.table-hover .table-info:hover > th {
 	background-color: var(--blue-300);
 }
 
 .table-warning,
-.table-warning>th,
-.table-warning>td {
+.table-warning > th,
+.table-warning > td {
 	background-color: var(--blue-300);
 }
 
 .table-warning th,
 .table-warning td,
 .table-warning thead th,
-.table-warning tbody+tbody {
+.table-warning tbody + tbody {
 	border-color: var(--yellow-500);
 }
 
@@ -337,21 +333,21 @@ pre {
 	background-color: var(--yellow-300);
 }
 
-.table-hover .table-warning:hover>td,
-.table-hover .table-warning:hover>th {
+.table-hover .table-warning:hover > td,
+.table-hover .table-warning:hover > th {
 	background-color: var(--yellow-300);
 }
 
 .table-danger,
-.table-danger>th,
-.table-danger>td {
+.table-danger > th,
+.table-danger > td {
 	background-color: var(--red-500);
 }
 
 .table-danger th,
 .table-danger td,
 .table-danger thead th,
-.table-danger tbody+tbody {
+.table-danger tbody + tbody {
 	border-color: var(--yellow-500);
 }
 
@@ -359,21 +355,21 @@ pre {
 	background-color: var(--red-400);
 }
 
-.table-hover .table-danger:hover>td,
-.table-hover .table-danger:hover>th {
+.table-hover .table-danger:hover > td,
+.table-hover .table-danger:hover > th {
 	background-color: var(--red-400);
 }
 
 .table-light,
-.table-light>th,
-.table-light>td {
+.table-light > th,
+.table-light > td {
 	background-color: var(--secondary);
 }
 
 .table-light th,
 .table-light td,
 .table-light thead th,
-.table-light tbody+tbody {
+.table-light tbody + tbody {
 	border-color: var(--secondary);
 }
 
@@ -381,21 +377,21 @@ pre {
 	background-color: var(--gray-300);
 }
 
-.table-hover .table-light:hover>td,
-.table-hover .table-light:hover>th {
+.table-hover .table-light:hover > td,
+.table-hover .table-light:hover > th {
 	background-color: var(--gray-300);
 }
 
 .table-dark,
-.table-dark>th,
-.table-dark>td {
+.table-dark > th,
+.table-dark > td {
 	background-color: var(--gray-200);
 }
 
 .table-dark th,
 .table-dark td,
 .table-dark thead th,
-.table-dark tbody+tbody {
+.table-dark tbody + tbody {
 	border-color: var(--gray-500);
 }
 
@@ -403,24 +399,24 @@ pre {
 	background-color: var(--gray-300);
 }
 
-.table-hover .table-dark:hover>td,
-.table-hover .table-dark:hover>th {
+.table-hover .table-dark:hover > td,
+.table-hover .table-dark:hover > th {
 	background-color: var(--gray-300);
 }
 
 .table-active,
-.table-active>th,
-.table-active>td {
-	background-color: rgba(0,0,0, 0.075);
+.table-active > th,
+.table-active > td {
+	background-color: rgba(0, 0, 0, 0.075);
 }
 
 .table-hover .table-active:hover {
-	background-color: rgba(0,0,0, 0.075);
+	background-color: rgba(0, 0, 0, 0.075);
 }
 
-.table-hover .table-active:hover>td,
-.table-hover .table-active:hover>th {
-	background-color: rgba(0,0,0, 0.075);
+.table-hover .table-active:hover > td,
+.table-hover .table-active:hover > th {
+	background-color: rgba(0, 0, 0, 0.075);
 }
 
 .table .thead-dark th {
@@ -446,14 +442,13 @@ pre {
 	border-color: var(--gray-700);
 }
 
-
 .table-dark.table-striped tbody tr:nth-of-type(odd) {
-	background-color: rgba(255,255,255, 0.05);
+	background-color: rgba(255, 255, 255, 0.05);
 }
 
 .table-dark.table-hover tbody tr:hover {
 	color: var(--gray-800);
-	background-color: rgba(255,255,255, 0.075);
+	background-color: rgba(255, 255, 255, 0.075);
 }
 
 .form-control {
@@ -491,8 +486,8 @@ select.form-control:focus::-ms-value {
 	color: var(--gray-400);
 }
 
-.form-check-input[disabled]~.form-check-label,
-.form-check-input:disabled~.form-check-label {
+.form-check-input[disabled] ~ .form-check-label,
+.form-check-input:disabled ~ .form-check-label {
 	color: var(--gray-600);
 }
 
@@ -527,44 +522,51 @@ select.form-control:focus::-ms-value {
 	box-shadow: 0 0 0 0.2rem rgba(var(--green-800), 0.25);
 }
 
-.was-validated .form-check-input:valid~.form-check-label,
-.form-check-input.is-valid~.form-check-label {
+.was-validated .form-check-input:valid ~ .form-check-label,
+.form-check-input.is-valid ~ .form-check-label {
 	color: var(--green);
 }
 
-.was-validated .custom-control-input:valid~.custom-control-label,
-.custom-control-input.is-valid~.custom-control-label {
+.was-validated .custom-control-input:valid ~ .custom-control-label,
+.custom-control-input.is-valid ~ .custom-control-label {
 	color: var(--green);
 }
 
-.was-validated .custom-control-input:valid~.custom-control-label::before,
-.custom-control-input.is-valid~.custom-control-label::before {
+.was-validated .custom-control-input:valid ~ .custom-control-label::before,
+.custom-control-input.is-valid ~ .custom-control-label::before {
 	border-color: var(--green);
 }
 
-.was-validated .custom-control-input:valid:checked~.custom-control-label::before,
-.custom-control-input.is-valid:checked~.custom-control-label::before {
+.was-validated
+	.custom-control-input:valid:checked
+	~ .custom-control-label::before,
+.custom-control-input.is-valid:checked ~ .custom-control-label::before {
 	border-color: var(--green-500);
 	background-color: var(--green-500);
 }
 
-.was-validated .custom-control-input:valid:focus~.custom-control-label::before,
-.custom-control-input.is-valid:focus~.custom-control-label::before {
+.was-validated
+	.custom-control-input:valid:focus
+	~ .custom-control-label::before,
+.custom-control-input.is-valid:focus ~ .custom-control-label::before {
 	box-shadow: 0 0 0 0.2rem rgba(var(--green-800), 0.25);
 }
 
-.was-validated .custom-control-input:valid:focus:not(:checked)~.custom-control-label::before,
-.custom-control-input.is-valid:focus:not(:checked)~.custom-control-label::before {
+.was-validated
+	.custom-control-input:valid:focus:not(:checked)
+	~ .custom-control-label::before,
+.custom-control-input.is-valid:focus:not(:checked)
+	~ .custom-control-label::before {
 	border-color: var(--green);
 }
 
-.was-validated .custom-file-input:valid~.custom-file-label,
-.custom-file-input.is-valid~.custom-file-label {
+.was-validated .custom-file-input:valid ~ .custom-file-label,
+.custom-file-input.is-valid ~ .custom-file-label {
 	border-color: var(--green);
 }
 
-.was-validated .custom-file-input:valid:focus~.custom-file-label,
-.custom-file-input.is-valid:focus~.custom-file-label {
+.was-validated .custom-file-input:valid:focus ~ .custom-file-label,
+.custom-file-input.is-valid:focus ~ .custom-file-label {
 	border-color: var(--green);
 	box-shadow: 0 0 0 0.2rem rgba(var(--green-800), 0.25);
 }
@@ -577,7 +579,6 @@ select.form-control:focus::-ms-value {
 	color: var(--white);
 	background-color: rgba(var(--red-700), 0.9);
 }
-
 
 .was-validated .form-control:invalid,
 .form-control.is-invalid {
@@ -601,48 +602,54 @@ select.form-control:focus::-ms-value {
 	box-shadow: 0 0 0 0.2rem rgba(var(--red-700), 0.25);
 }
 
-.was-validated .form-check-input:invalid~.form-check-label,
-.form-check-input.is-invalid~.form-check-label {
+.was-validated .form-check-input:invalid ~ .form-check-label,
+.form-check-input.is-invalid ~ .form-check-label {
 	color: var(--red);
 }
 
-.was-validated .custom-control-input:invalid~.custom-control-label,
-.custom-control-input.is-invalid~.custom-control-label {
+.was-validated .custom-control-input:invalid ~ .custom-control-label,
+.custom-control-input.is-invalid ~ .custom-control-label {
 	color: var(--red);
 }
 
-.was-validated .custom-control-input:invalid~.custom-control-label::before,
-.custom-control-input.is-invalid~.custom-control-label::before {
+.was-validated .custom-control-input:invalid ~ .custom-control-label::before,
+.custom-control-input.is-invalid ~ .custom-control-label::before {
 	border-color: var(--red);
 }
 
-.was-validated .custom-control-input:invalid:checked~.custom-control-label::before,
-.custom-control-input.is-invalid:checked~.custom-control-label::before {
+.was-validated
+	.custom-control-input:invalid:checked
+	~ .custom-control-label::before,
+.custom-control-input.is-invalid:checked ~ .custom-control-label::before {
 	border-color: var(--red-400);
 	background-color: var(--red-400);
 }
 
-.was-validated .custom-control-input:invalid:focus~.custom-control-label::before,
-.custom-control-input.is-invalid:focus~.custom-control-label::before {
+.was-validated
+	.custom-control-input:invalid:focus
+	~ .custom-control-label::before,
+.custom-control-input.is-invalid:focus ~ .custom-control-label::before {
 	box-shadow: 0 0 0 0.2rem rgba(var(--red-700), 0.25);
 }
 
-.was-validated .custom-control-input:invalid:focus:not(:checked)~.custom-control-label::before,
-.custom-control-input.is-invalid:focus:not(:checked)~.custom-control-label::before {
+.was-validated
+	.custom-control-input:invalid:focus:not(:checked)
+	~ .custom-control-label::before,
+.custom-control-input.is-invalid:focus:not(:checked)
+	~ .custom-control-label::before {
 	border-color: var(--red);
 }
 
-.was-validated .custom-file-input:invalid~.custom-file-label,
-.custom-file-input.is-invalid~.custom-file-label {
+.was-validated .custom-file-input:invalid ~ .custom-file-label,
+.custom-file-input.is-invalid ~ .custom-file-label {
 	border-color: var(--red);
 }
 
-.was-validated .custom-file-input:invalid:focus~.custom-file-label,
-.custom-file-input.is-invalid:focus~.custom-file-label {
+.was-validated .custom-file-input:invalid:focus ~ .custom-file-label,
+.custom-file-input.is-invalid:focus ~ .custom-file-label {
 	border-color: var(--red);
 	box-shadow: 0 0 0 0.2rem rgba(var(--red-700), 0.25);
 }
-
 
 .btn {
 	color: var(--gray-900);
@@ -681,7 +688,7 @@ select.form-control:focus::-ms-value {
 
 .btn-primary:not(:disabled):not(.disabled):active,
 .btn-primary:not(:disabled):not(.disabled).active,
-.show>.btn-primary.dropdown-toggle {
+.show > .btn-primary.dropdown-toggle {
 	color: var(--white);
 	background-color: var(--primary);
 	border-color: var(--blue-700);
@@ -689,7 +696,7 @@ select.form-control:focus::-ms-value {
 
 .btn-primary:not(:disabled):not(.disabled):active:focus,
 .btn-primary:not(:disabled):not(.disabled).active:focus,
-.show>.btn-primary.dropdown-toggle:focus {
+.show > .btn-primary.dropdown-toggle:focus {
 	box-shadow: 0 0 0 0.2rem rgba(110, 139, 190, 0.5);
 }
 
@@ -722,7 +729,7 @@ select.form-control:focus::-ms-value {
 
 .btn-secondary:not(:disabled):not(.disabled):active,
 .btn-secondary:not(:disabled):not(.disabled).active,
-.show>.btn-secondary.dropdown-toggle {
+.show > .btn-secondary.dropdown-toggle {
 	color: var(--dark);
 	background-color: var(--secondary);
 	border-color: var(--gray-300);
@@ -730,7 +737,7 @@ select.form-control:focus::-ms-value {
 
 .btn-secondary:not(:disabled):not(.disabled):active:focus,
 .btn-secondary:not(:disabled):not(.disabled).active:focus,
-.show>.btn-secondary.dropdown-toggle:focus {
+.show > .btn-secondary.dropdown-toggle:focus {
 	box-shadow: 0 0 0 0.2rem rgba(147, 154, 161, 0.5);
 }
 
@@ -763,7 +770,7 @@ select.form-control:focus::-ms-value {
 
 .btn-success:not(:disabled):not(.disabled):active,
 .btn-success:not(:disabled):not(.disabled).active,
-.show>.btn-success.dropdown-toggle {
+.show > .btn-success.dropdown-toggle {
 	color: var(--white);
 	background-color: var(--green-700);
 	border-color: var(--green-700);
@@ -771,7 +778,7 @@ select.form-control:focus::-ms-value {
 
 .btn-success:not(:disabled):not(.disabled):active:focus,
 .btn-success:not(:disabled):not(.disabled).active:focus,
-.show>.btn-success.dropdown-toggle:focus {
+.show > .btn-success.dropdown-toggle:focus {
 	box-shadow: 0 0 0 0.2rem rgba(64, 162, 87, 0.5);
 }
 
@@ -804,7 +811,7 @@ select.form-control:focus::-ms-value {
 
 .btn-info:not(:disabled):not(.disabled):active,
 .btn-info:not(:disabled):not(.disabled).active,
-.show>.btn-info.dropdown-toggle {
+.show > .btn-info.dropdown-toggle {
 	color: var(--white);
 	background-color: var(--green-600);
 	border-color: var(--cyan-700);
@@ -812,7 +819,7 @@ select.form-control:focus::-ms-value {
 
 .btn-info:not(:disabled):not(.disabled):active:focus,
 .btn-info:not(:disabled):not(.disabled).active:focus,
-.show>.btn-info.dropdown-toggle:focus {
+.show > .btn-info.dropdown-toggle:focus {
 	box-shadow: 0 0 0 0.2rem rgba(var(--cyan-600), 0.5);
 }
 
@@ -845,7 +852,7 @@ select.form-control:focus::-ms-value {
 
 .btn-warning:not(:disabled):not(.disabled):active,
 .btn-warning:not(:disabled):not(.disabled).active,
-.show>.btn-warning.dropdown-toggle {
+.show > .btn-warning.dropdown-toggle {
 	color: var(--dark);
 	background-color: var(--yellow-600);
 	border-color: var(--yellow-700);
@@ -853,7 +860,7 @@ select.form-control:focus::-ms-value {
 
 .btn-warning:not(:disabled):not(.disabled):active:focus,
 .btn-warning:not(:disabled):not(.disabled).active:focus,
-.show>.btn-warning.dropdown-toggle:focus {
+.show > .btn-warning.dropdown-toggle:focus {
 	box-shadow: 0 0 0 0.2rem rgba(196, 161, 53, 0.5);
 }
 
@@ -886,7 +893,7 @@ select.form-control:focus::-ms-value {
 
 .btn-danger:not(:disabled):not(.disabled):active,
 .btn-danger:not(:disabled):not(.disabled).active,
-.show>.btn-danger.dropdown-toggle {
+.show > .btn-danger.dropdown-toggle {
 	color: var(--white);
 	background-color: var(--red-700);
 	border-color: var(--red-700);
@@ -894,7 +901,7 @@ select.form-control:focus::-ms-value {
 
 .btn-danger:not(:disabled):not(.disabled):active:focus,
 .btn-danger:not(:disabled):not(.disabled).active:focus,
-.show>.btn-danger.dropdown-toggle:focus {
+.show > .btn-danger.dropdown-toggle:focus {
 	box-shadow: 0 0 0 0.2rem rgba(212, 88, 102, 0.5);
 }
 
@@ -927,7 +934,7 @@ select.form-control:focus::-ms-value {
 
 .btn-light:not(:disabled):not(.disabled):active,
 .btn-light:not(:disabled):not(.disabled).active,
-.show>.btn-light.dropdown-toggle {
+.show > .btn-light.dropdown-toggle {
 	color: var(--dark);
 	background-color: var(--secondary);
 	border-color: var(--gray-300);
@@ -935,7 +942,7 @@ select.form-control:focus::-ms-value {
 
 .btn-light:not(:disabled):not(.disabled):active:focus,
 .btn-light:not(:disabled):not(.disabled).active:focus,
-.show>.btn-light.dropdown-toggle:focus {
+.show > .btn-light.dropdown-toggle:focus {
 	box-shadow: 0 0 0 0.2rem rgba(147, 154, 161, 0.5);
 }
 
@@ -968,7 +975,7 @@ select.form-control:focus::-ms-value {
 
 .btn-dark:not(:disabled):not(.disabled):active,
 .btn-dark:not(:disabled):not(.disabled).active,
-.show>.btn-dark.dropdown-toggle {
+.show > .btn-dark.dropdown-toggle {
 	color: var(--white);
 	background-color: var(--dark);
 	border-color: var(--dark);
@@ -976,7 +983,7 @@ select.form-control:focus::-ms-value {
 
 .btn-dark:not(:disabled):not(.disabled):active:focus,
 .btn-dark:not(:disabled):not(.disabled).active:focus,
-.show>.btn-dark.dropdown-toggle:focus {
+.show > .btn-dark.dropdown-toggle:focus {
 	box-shadow: 0 0 0 0.2rem rgba(38, 38, 38, 0.5);
 }
 
@@ -1003,7 +1010,7 @@ select.form-control:focus::-ms-value {
 
 .btn-outline-primary:not(:disabled):not(.disabled):active,
 .btn-outline-primary:not(:disabled):not(.disabled).active,
-.show>.btn-outline-primary.dropdown-toggle {
+.show > .btn-outline-primary.dropdown-toggle {
 	color: var(--white);
 	background-color: var(--blue);
 	border-color: var(--blue);
@@ -1011,7 +1018,7 @@ select.form-control:focus::-ms-value {
 
 .btn-outline-primary:not(:disabled):not(.disabled):active:focus,
 .btn-outline-primary:not(:disabled):not(.disabled).active:focus,
-.show>.btn-outline-primary.dropdown-toggle:focus {
+.show > .btn-outline-primary.dropdown-toggle:focus {
 	box-shadow: 0 0 0 0.2rem rgba(var(--blue-500), 0.5);
 }
 
@@ -1038,7 +1045,7 @@ select.form-control:focus::-ms-value {
 
 .btn-outline-secondary:not(:disabled):not(.disabled):active,
 .btn-outline-secondary:not(:disabled):not(.disabled).active,
-.show>.btn-outline-secondary.dropdown-toggle {
+.show > .btn-outline-secondary.dropdown-toggle {
 	color: var(--dark);
 	background-color: var(--gray-500);
 	border-color: var(--gray-500);
@@ -1046,7 +1053,7 @@ select.form-control:focus::-ms-value {
 
 .btn-outline-secondary:not(:disabled):not(.disabled):active:focus,
 .btn-outline-secondary:not(:disabled):not(.disabled).active:focus,
-.show>.btn-outline-secondary.dropdown-toggle:focus {
+.show > .btn-outline-secondary.dropdown-toggle:focus {
 	box-shadow: 0 0 0 0.2rem rgba(173, 181, 189, 0.5);
 }
 
@@ -1073,7 +1080,7 @@ select.form-control:focus::-ms-value {
 
 .btn-outline-success:not(:disabled):not(.disabled):active,
 .btn-outline-success:not(:disabled):not(.disabled).active,
-.show>.btn-outline-success.dropdown-toggle {
+.show > .btn-outline-success.dropdown-toggle {
 	color: var(--white);
 	background-color: var(--green);
 	border-color: var(--green);
@@ -1081,7 +1088,7 @@ select.form-control:focus::-ms-value {
 
 .btn-outline-success:not(:disabled):not(.disabled):active:focus,
 .btn-outline-success:not(:disabled):not(.disabled).active:focus,
-.show>.btn-outline-success.dropdown-toggle:focus {
+.show > .btn-outline-success.dropdown-toggle:focus {
 	box-shadow: 0 0 0 0.2rem rgba(var(--green-800), 0.5);
 }
 
@@ -1108,7 +1115,7 @@ select.form-control:focus::-ms-value {
 
 .btn-outline-info:not(:disabled):not(.disabled):active,
 .btn-outline-info:not(:disabled):not(.disabled).active,
-.show>.btn-outline-info.dropdown-toggle {
+.show > .btn-outline-info.dropdown-toggle {
 	color: var(--white);
 	background-color: var(--cyan);
 	border-color: var(--cyan);
@@ -1116,7 +1123,7 @@ select.form-control:focus::-ms-value {
 
 .btn-outline-info:not(:disabled):not(.disabled):active:focus,
 .btn-outline-info:not(:disabled):not(.disabled).active:focus,
-.show>.btn-outline-info.dropdown-toggle:focus {
+.show > .btn-outline-info.dropdown-toggle:focus {
 	box-shadow: 0 0 0 0.2rem rgba(25, 150, 170, 0.5);
 }
 
@@ -1143,7 +1150,7 @@ select.form-control:focus::-ms-value {
 
 .btn-outline-warning:not(:disabled):not(.disabled):active,
 .btn-outline-warning:not(:disabled):not(.disabled).active,
-.show>.btn-outline-warning.dropdown-toggle {
+.show > .btn-outline-warning.dropdown-toggle {
 	color: var(--dark);
 	background-color: var(--yellow);
 	border-color: var(--yellow);
@@ -1151,7 +1158,7 @@ select.form-control:focus::-ms-value {
 
 .btn-outline-warning:not(:disabled):not(.disabled):active:focus,
 .btn-outline-warning:not(:disabled):not(.disabled).active:focus,
-.show>.btn-outline-warning.dropdown-toggle:focus {
+.show > .btn-outline-warning.dropdown-toggle:focus {
 	box-shadow: 0 0 0 0.2rem rgba(var(--yellow-500), 0.5);
 }
 
@@ -1178,7 +1185,7 @@ select.form-control:focus::-ms-value {
 
 .btn-outline-danger:not(:disabled):not(.disabled):active,
 .btn-outline-danger:not(:disabled):not(.disabled).active,
-.show>.btn-outline-danger.dropdown-toggle {
+.show > .btn-outline-danger.dropdown-toggle {
 	color: var(--white);
 	background-color: var(--red);
 	border-color: var(--red);
@@ -1186,7 +1193,7 @@ select.form-control:focus::-ms-value {
 
 .btn-outline-danger:not(:disabled):not(.disabled):active:focus,
 .btn-outline-danger:not(:disabled):not(.disabled).active:focus,
-.show>.btn-outline-danger.dropdown-toggle:focus {
+.show > .btn-outline-danger.dropdown-toggle:focus {
 	box-shadow: 0 0 0 0.2rem rgba(var(--red-700), 0.5);
 }
 
@@ -1213,7 +1220,7 @@ select.form-control:focus::-ms-value {
 
 .btn-outline-light:not(:disabled):not(.disabled):active,
 .btn-outline-light:not(:disabled):not(.disabled).active,
-.show>.btn-outline-light.dropdown-toggle {
+.show > .btn-outline-light.dropdown-toggle {
 	color: var(--dark);
 	background-color: var(--gray-500);
 	border-color: var(--gray-500);
@@ -1221,7 +1228,7 @@ select.form-control:focus::-ms-value {
 
 .btn-outline-light:not(:disabled):not(.disabled):active:focus,
 .btn-outline-light:not(:disabled):not(.disabled).active:focus,
-.show>.btn-outline-light.dropdown-toggle:focus {
+.show > .btn-outline-light.dropdown-toggle:focus {
 	box-shadow: 0 0 0 0.2rem rgba(173, 181, 189, 0.5);
 }
 
@@ -1243,7 +1250,7 @@ select.form-control:focus::-ms-value {
 
 .btn-outline-dark:not(:disabled):not(.disabled):active,
 .btn-outline-dark:not(:disabled):not(.disabled).active,
-.show>.btn-outline-dark.dropdown-toggle {
+.show > .btn-outline-dark.dropdown-toggle {
 	color: var(--white);
 	background-color: var(--dark);
 	border-color: var(--dark);
@@ -1251,7 +1258,7 @@ select.form-control:focus::-ms-value {
 
 .btn-outline-dark:not(:disabled):not(.disabled):active:focus,
 .btn-outline-dark:not(:disabled):not(.disabled).active:focus,
-.show>.btn-outline-dark.dropdown-toggle:focus {
+.show > .btn-outline-dark.dropdown-toggle:focus {
 	box-shadow: 0 0 0 0.2rem var(--gray-300);
 }
 
@@ -1313,33 +1320,33 @@ select.form-control:focus::-ms-value {
 	border: 1px solid var(--gray-900);
 }
 
-.custom-control-input:checked~.custom-control-label::before {
+.custom-control-input:checked ~ .custom-control-label::before {
 	color: var(--white);
 	border-color: var(--blue);
 	background-color: var(--blue);
 }
 
-.custom-control-input:focus~.custom-control-label::before {
+.custom-control-input:focus ~ .custom-control-label::before {
 	box-shadow: 0 0 0 0.2rem var(--blue-600);
 }
 
-.custom-control-input:focus:not(:checked)~.custom-control-label::before {
+.custom-control-input:focus:not(:checked) ~ .custom-control-label::before {
 	border-color: var(--gray-100);
 }
 
-.custom-control-input:not(:disabled):active~.custom-control-label::before {
+.custom-control-input:not(:disabled):active ~ .custom-control-label::before {
 	color: var(--white);
 	background-color: var(--gray-400);
 	border-color: var(--gray-400);
 }
 
-.custom-control-input[disabled]~.custom-control-label,
-.custom-control-input:disabled~.custom-control-label {
+.custom-control-input[disabled] ~ .custom-control-label,
+.custom-control-input:disabled ~ .custom-control-label {
 	color: var(--gray-600);
 }
 
-.custom-control-input[disabled]~.custom-control-label::before,
-.custom-control-input:disabled~.custom-control-label::before {
+.custom-control-input[disabled] ~ .custom-control-label::before,
+.custom-control-input:disabled ~ .custom-control-label::before {
 	background-color: var(--gray-800);
 }
 
@@ -1348,20 +1355,28 @@ select.form-control:focus::-ms-value {
 	border: var(--cyan) solid 1px;
 }
 
-.custom-checkbox .custom-control-input:indeterminate~.custom-control-label::before {
+.custom-checkbox
+	.custom-control-input:indeterminate
+	~ .custom-control-label::before {
 	border-color: var(--blue);
 	background-color: var(--blue);
 }
 
-.custom-checkbox .custom-control-input:disabled:checked~.custom-control-label::before {
+.custom-checkbox
+	.custom-control-input:disabled:checked
+	~ .custom-control-label::before {
 	background-color: rgba(var(--blue-500), 0.5);
 }
 
-.custom-checkbox .custom-control-input:disabled:indeterminate~.custom-control-label::before {
+.custom-checkbox
+	.custom-control-input:disabled:indeterminate
+	~ .custom-control-label::before {
 	background-color: rgba(var(--blue-500), 0.5);
 }
 
-.custom-radio .custom-control-input:disabled:checked~.custom-control-label::before {
+.custom-radio
+	.custom-control-input:disabled:checked
+	~ .custom-control-label::before {
 	background-color: rgba(var(--blue-500), 0.5);
 }
 
@@ -1369,13 +1384,14 @@ select.form-control:focus::-ms-value {
 	background-color: var(--cyan);
 }
 
-
-.custom-switch .custom-control-input:checked~.custom-control-label::after {
+.custom-switch .custom-control-input:checked ~ .custom-control-label::after {
 	background-color: var(--gray-900);
 	transform: translateX(0.75rem);
 }
 
-.custom-switch .custom-control-input:disabled:checked~.custom-control-label::before {
+.custom-switch
+	.custom-control-input:disabled:checked
+	~ .custom-control-label::before {
 	background-color: rgba(var(--blue-500), 0.5);
 }
 
@@ -1403,13 +1419,13 @@ select.form-control:focus::-ms-value {
 	text-shadow: 0 0 0 var(--gray-200);
 }
 
-.custom-file-input:focus~.custom-file-label {
+.custom-file-input:focus ~ .custom-file-label {
 	border-color: var(--gray-100);
 	box-shadow: 0 0 0 0.2rem var(--blue-600);
 }
 
-.custom-file-input[disabled]~.custom-file-label,
-.custom-file-input:disabled~.custom-file-label {
+.custom-file-input[disabled] ~ .custom-file-label,
+.custom-file-input:disabled ~ .custom-file-label {
 	background-color: var(--gray-800);
 }
 
@@ -1425,15 +1441,21 @@ select.form-control:focus::-ms-value {
 }
 
 .custom-range:focus::-webkit-slider-thumb {
-	box-shadow: 0 0 0 1px var(--gray-800), 0 0 0 0.2rem var(--blue-600);
+	box-shadow:
+		0 0 0 1px var(--gray-800),
+		0 0 0 0.2rem var(--blue-600);
 }
 
 .custom-range:focus::-moz-range-thumb {
-	box-shadow: 0 0 0 1px var(--gray-800), 0 0 0 0.2rem var(--blue-600);
+	box-shadow:
+		0 0 0 1px var(--gray-800),
+		0 0 0 0.2rem var(--blue-600);
 }
 
 .custom-range:focus::-ms-thumb {
-	box-shadow: 0 0 0 1px var(--gray-800), 0 0 0 0.2rem var(--blue-600);
+	box-shadow:
+		0 0 0 1px var(--gray-800),
+		0 0 0 0.2rem var(--blue-600);
 }
 
 .custom-range::-webkit-slider-thumb {
@@ -1452,7 +1474,6 @@ select.form-control:focus::-ms-value {
 	background-color: var(--blue);
 }
 
-
 .custom-range::-moz-range-thumb:active {
 	background-color: var(--gray-800);
 }
@@ -1468,7 +1489,6 @@ select.form-control:focus::-ms-value {
 .custom-range::-ms-thumb:active {
 	background-color: var(--gray-400);
 }
-
 
 .custom-range::-ms-fill-lower {
 	background-color: var(--gray-300);
@@ -1504,7 +1524,7 @@ select.form-control:focus::-ms-value {
 
 .nav-tabs .nav-link:hover,
 .nav-tabs .nav-link:focus {
-    background: var(--gray-700);
+	background: var(--gray-700);
 	border-color: var(--gray-900) var(--gray-900) var(--gray-900);
 }
 
@@ -1520,7 +1540,7 @@ select.form-control:focus::-ms-value {
 }
 
 .nav-pills .nav-link.active,
-.nav-pills .show>.nav-link {
+.nav-pills .show > .nav-link {
 	color: var(--white);
 	background-color: var(--blue);
 }
@@ -1547,8 +1567,8 @@ select.form-control:focus::-ms-value {
 	color: var(--gray-400);
 }
 
-.navbar-light .navbar-nav .show>.nav-link,
-.navbar-light .navbar-nav .active>.nav-link,
+.navbar-light .navbar-nav .show > .nav-link,
+.navbar-light .navbar-nav .active > .nav-link,
 .navbar-light .navbar-nav .nav-link.show,
 .navbar-light .navbar-nav .nav-link.active {
 	color: var(--gray-500);
@@ -1556,9 +1576,8 @@ select.form-control:focus::-ms-value {
 
 .navbar-light .navbar-toggler {
 	color: var(--gray-300);
-	border-color: rgba(0,0,0, 0.1);
+	border-color: rgba(0, 0, 0, 0.1);
 }
-
 
 .navbar-light .navbar-text {
 	color: var(--gray-300);
@@ -1583,33 +1602,32 @@ select.form-control:focus::-ms-value {
 }
 
 .navbar-dark .navbar-nav .nav-link {
-	color: rgba(255,255,255, 0.5);
+	color: rgba(255, 255, 255, 0.5);
 }
 
 .navbar-dark .navbar-nav .nav-link:hover,
 .navbar-dark .navbar-nav .nav-link:focus {
-	color: rgba(255,255,255, 0.75);
+	color: rgba(255, 255, 255, 0.75);
 }
 
 .navbar-dark .navbar-nav .nav-link.disabled {
-	color: rgba(255,255,255, 0.25);
+	color: rgba(255, 255, 255, 0.25);
 }
 
-.navbar-dark .navbar-nav .show>.nav-link,
-.navbar-dark .navbar-nav .active>.nav-link,
+.navbar-dark .navbar-nav .show > .nav-link,
+.navbar-dark .navbar-nav .active > .nav-link,
 .navbar-dark .navbar-nav .nav-link.show,
 .navbar-dark .navbar-nav .nav-link.active {
 	color: var(--white);
 }
 
 .navbar-dark .navbar-toggler {
-	color: rgba(255,255,255, 0.5);
-	border-color: rgba(255,255,255, 0.1);
+	color: rgba(255, 255, 255, 0.5);
+	border-color: rgba(255, 255, 255, 0.1);
 }
 
-
 .navbar-dark .navbar-text {
-	color: rgba(255,255,255, 0.5);
+	color: rgba(255, 255, 255, 0.5);
 }
 
 .navbar-dark .navbar-text a {
@@ -1627,16 +1645,16 @@ select.form-control:focus::-ms-value {
 }
 
 .card-header {
-	background-color:var(--dark);
+	background-color: var(--dark);
 	border-bottom: 0px;
 }
 
 .card-footer {
-	background-color: rgba(0,0,0, 0.85);
+	background-color: rgba(0, 0, 0, 0.85);
 	border-top: 1px solid var(--gray-500);
 }
 
-.breadcrumb-item+.breadcrumb-item::before {
+.breadcrumb-item + .breadcrumb-item::before {
 	color: var(--gray-600);
 }
 
@@ -1659,7 +1677,6 @@ select.form-control:focus::-ms-value {
 .page-link:focus {
 	box-shadow: 0 0 0 0.2rem var(--blue-600);
 }
-
 
 .page-item.active .page-link {
 	color: var(--white);
@@ -1918,7 +1935,6 @@ a.badge-dark.focus {
 	color: var(--dark);
 }
 
-
 .progress {
 	background-color: var(--gray-200);
 }
@@ -1928,9 +1944,17 @@ a.badge-dark.focus {
 	background-color: var(--blue);
 }
 
-
 .progress-bar-striped {
-	background-image: linear-gradient(45deg, rgba(255,255,255, 0.15) 25%, transparent 25%, transparent 50%, rgba(255,255,255, 0.15) 50%, rgba(255,255,255, 0.15) 75%, transparent 75%, transparent);
+	background-image: linear-gradient(
+		45deg,
+		rgba(255, 255, 255, 0.15) 25%,
+		transparent 25%,
+		transparent 50%,
+		rgba(255, 255, 255, 0.15) 50%,
+		rgba(255, 255, 255, 0.15) 75%,
+		transparent 75%,
+		transparent
+	);
 }
 
 .list-group-item-action {
@@ -1950,7 +1974,7 @@ a.badge-dark.focus {
 
 .list-group-item {
 	background-color: var(--gray-900);
-	border: 1px solid rgba(0,0,0, 0.25);
+	border: 1px solid rgba(0, 0, 0, 0.25);
 }
 
 .list-group-item.disabled,
@@ -2111,20 +2135,20 @@ a.badge-dark.focus {
 }
 
 .toast {
-	background-color: rgba(0,0,0, 0.85);
-	border: 1px solid rgba(0,0,0, 0.1);
-	box-shadow: 0 0.25rem 0.75rem rgba(0,0,0, 0.1);
+	background-color: rgba(0, 0, 0, 0.85);
+	border: 1px solid rgba(0, 0, 0, 0.1);
+	box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.1);
 }
 
 .toast-header {
 	color: var(--gray-600);
-	background-color: rgba(255,255,255, 0.85);
-	border-bottom: 1px solid rgba(0,0,0, 0.05);
+	background-color: rgba(255, 255, 255, 0.85);
+	border-bottom: 1px solid rgba(0, 0, 0, 0.05);
 }
 
 .modal {
 	background-color: var(--gray-900);
-	border: 1px solid rgba(0,0,0, 0.82);
+	border: 1px solid rgba(0, 0, 0, 0.82);
 }
 
 .modal-backdrop {
@@ -2143,7 +2167,6 @@ a.badge-dark.focus {
 .bs-tooltip-auto[x-placement^="top"] .arrow::before {
 	border-top-color: var(--dark);
 }
-
 
 .bs-tooltip-right .arrow::before,
 .bs-tooltip-auto[x-placement^="right"] .arrow::before {
@@ -2167,36 +2190,36 @@ a.badge-dark.focus {
 
 .popover {
 	background-color: var(--dark);
-	border: 1px solid rgba(0,0,0, 0.2);
+	border: 1px solid rgba(0, 0, 0, 0.2);
 }
 
-.bs-popover-top>.arrow::before,
-.bs-popover-auto[x-placement^="top"]>.arrow::before {
-	border-top-color: rgba(0,0,0, 0.25);
+.bs-popover-top > .arrow::before,
+.bs-popover-auto[x-placement^="top"] > .arrow::before {
+	border-top-color: rgba(0, 0, 0, 0.25);
 }
 
-.bs-popover-top>.arrow::after,
-.bs-popover-auto[x-placement^="top"]>.arrow::after {
+.bs-popover-top > .arrow::after,
+.bs-popover-auto[x-placement^="top"] > .arrow::after {
 	border-top-color: var(--dark);
 }
 
-.bs-popover-right>.arrow::before,
-.bs-popover-auto[x-placement^="right"]>.arrow::before {
-	border-right-color: rgba(0,0,0, 0.25);
+.bs-popover-right > .arrow::before,
+.bs-popover-auto[x-placement^="right"] > .arrow::before {
+	border-right-color: rgba(0, 0, 0, 0.25);
 }
 
-.bs-popover-right>.arrow::after,
-.bs-popover-auto[x-placement^="right"]>.arrow::after {
+.bs-popover-right > .arrow::after,
+.bs-popover-auto[x-placement^="right"] > .arrow::after {
 	border-right-color: var(--dark);
 }
 
-.bs-popover-bottom>.arrow::before,
-.bs-popover-auto[x-placement^="bottom"]>.arrow::before {
-	border-bottom-color: rgba(0,0,0, 0.25);
+.bs-popover-bottom > .arrow::before,
+.bs-popover-auto[x-placement^="bottom"] > .arrow::before {
+	border-bottom-color: rgba(0, 0, 0, 0.25);
 }
 
-.bs-popover-bottom>.arrow::after,
-.bs-popover-auto[x-placement^="bottom"]>.arrow::after {
+.bs-popover-bottom > .arrow::after,
+.bs-popover-auto[x-placement^="bottom"] > .arrow::after {
 	border-bottom-color: var(--dark);
 }
 
@@ -2205,13 +2228,13 @@ a.badge-dark.focus {
 	border-bottom: 1px solid var(--dark);
 }
 
-.bs-popover-left>.arrow::before,
-.bs-popover-auto[x-placement^="left"]>.arrow::before {
-	border-left-color: rgba(0,0,0, 0.25);
+.bs-popover-left > .arrow::before,
+.bs-popover-auto[x-placement^="left"] > .arrow::before {
+	border-left-color: rgba(0, 0, 0, 0.25);
 }
 
-.bs-popover-left>.arrow::after,
-.bs-popover-auto[x-placement^="left"]>.arrow::after {
+.bs-popover-left > .arrow::after,
+.bs-popover-auto[x-placement^="left"] > .arrow::after {
 	border-left-color: var(--dark);
 }
 
@@ -2235,8 +2258,6 @@ a.badge-dark.focus {
 .carousel-control-next:focus {
 	color: var(--white);
 }
-
-
 
 .carousel-indicators li {
 	background-color: var(--white);
@@ -2419,15 +2440,15 @@ button.bg-dark:focus {
 }
 
 .shadow-sm {
-	box-shadow: 0 0.125rem 0.25rem rgba(0,0,0, 0.075) !important;
+	box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075) !important;
 }
 
 .shadow {
-	box-shadow: 0 0.5rem 1rem rgba(0,0,0, 0.15) !important;
+	box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
 }
 
 .shadow-lg {
-	box-shadow: 0 1rem 3rem rgba(0,0,0, 0.175) !important;
+	box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
 }
 
 .text-white {
@@ -2519,12 +2540,12 @@ a.text-dark:focus {
 }
 
 .text-white-50 {
-	color: rgba(255,255,255, 0.5) !important;
+	color: rgba(255, 255, 255, 0.5) !important;
 }
 
 /* Lorekeeper Specific */
 .main-content {
-	background: var(--gray-800)
+	background: var(--gray-800);
 }
 
 #app {
@@ -2532,15 +2553,15 @@ a.text-dark:focus {
 }
 
 .sidebar ul li {
-    background: var(--gray-800);
+	background: var(--gray-800);
 }
 
 .sidebar ul li a {
-    color: var(--gray-200);
+	color: var(--gray-200);
 }
 .sidebar ul li a:hover {
-    background: var(--gray-700);
-    color: var(--gray-300);
+	background: var(--gray-700);
+	color: var(--gray-300);
 }
 
 .breadcrumb-item a {
@@ -2549,26 +2570,49 @@ a.text-dark:focus {
 .breadcrumb-item a:hover {
 	color: var(--gray-500);
 }
-.site-footer .copyright { color: var(--gray-600); }
-
-.ubt-bottom { border-bottom-color: var(--gray-900)}
-.ubt-top { border-top-color: var(--gray-900)}
-
-.nav-tabs .nav-item .active { background: var(--gray-900) }
-
-.btn-faded { background: var(--gray-700); }
-h1 a, h2 a, h3 a, h4 a, h5 a, a.h1, a.h2, a.h3, a.h4, a.h5 { color: var(--gray-600); }
-
-.character-bio .nav-tabs.card-header-tabs .active {
-    background-color: var(--gray-900);
-    border-bottom: 0;
+.site-footer .copyright {
+	color: var(--gray-600);
 }
 
-.image-nav .nav-item a.active { border-color: transparent; background-color: var(--gray-900); }
-.img-thumbnail { border-color: var(--dark); }
+.ubt-bottom {
+	border-bottom-color: var(--gray-900);
+}
+.ubt-top {
+	border-top-color: var(--gray-900);
+}
 
+.nav-tabs .nav-item .active {
+	background: var(--gray-900);
+}
 
+.btn-faded {
+	background: var(--gray-700);
+}
+h1 a,
+h2 a,
+h3 a,
+h4 a,
+h5 a,
+a.h1,
+a.h2,
+a.h3,
+a.h4,
+a.h5 {
+	color: var(--gray-600);
+}
 
+.character-bio .nav-tabs.card-header-tabs .active {
+	background-color: var(--gray-900);
+	border-bottom: 0;
+}
+
+.image-nav .nav-item a.active {
+	border-color: transparent;
+	background-color: var(--gray-900);
+}
+.img-thumbnail {
+	border-color: var(--dark);
+}
 
 /**
  * selectize.dark.css (v0.11.2) - Dark Theme
@@ -2587,209 +2631,226 @@ h1 a, h2 a, h3 a, h4 a, h5 a, a.h1, a.h2, a.h3, a.h4, a.h5 { color: var(--gray-6
  * @author Damien "Mistic" Sorel <http://www.strangeplanet.fr>
  */
 
-.selectize-control.plugin-drag_drop.multi>.selectize-input>div.ui-sortable-placeholder {
-    background: var(--gray-100) !important;
-    background: rgba(0, 0, 0, 0.06) !important;
-    -webkit-box-shadow: inset 0 0 12px 4px var(--white);
-    box-shadow: inset 0 0 12px 4px var(--white);
+.selectize-control.plugin-drag_drop.multi
+	> .selectize-input
+	> div.ui-sortable-placeholder {
+	background: var(--gray-100) !important;
+	background: rgba(0, 0, 0, 0.06) !important;
+	-webkit-box-shadow: inset 0 0 12px 4px var(--white);
+	box-shadow: inset 0 0 12px 4px var(--white);
 }
 
 .selectize-control.plugin-drag_drop .ui-sortable-helper {
-    -webkit-box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+	-webkit-box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+	box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
 }
 
 .selectize-dropdown-header {
-    border-bottom: 1px solid var(--gray-500);
-    background: var(--dark);
+	border-bottom: 1px solid var(--gray-500);
+	background: var(--dark);
 }
 
 .selectize-dropdown-header-close {
-    color: var(--gray-200);
+	color: var(--gray-200);
 }
 
 .selectize-dropdown-header-close:hover {
-    color: var(--gray-200);
+	color: var(--gray-200);
 }
 
 .selectize-dropdown.plugin-optgroup_columns .optgroup {
-    border-right: 1px solid var(--gray-100);
+	border-right: 1px solid var(--gray-100);
 }
 
 .selectize-dropdown.plugin-optgroup_columns .optgroup:last-child {
-    border-right: 0 none;
+	border-right: 0 none;
 }
 
 .selectize-dropdown.plugin-optgroup_columns .optgroup-header {
-    border-top: 0 none;
+	border-top: 0 none;
 }
 
 .selectize-control.plugin-remove_button [data-value] {
-    padding-right: 24px !important;
+	padding-right: 24px !important;
 }
 
 .selectize-control.plugin-remove_button [data-value] .remove {
-    border-left: 1px solid var(--blue-500);
+	border-left: 1px solid var(--blue-500);
 }
 
 .selectize-control.plugin-remove_button [data-value].active .remove {
-    border-left-color: var(--blue-700);
+	border-left-color: var(--blue-700);
 }
 
 .selectize-control.plugin-remove_button .disabled [data-value] .remove {
-    border-left-color: var(--gray-200);
+	border-left-color: var(--gray-200);
 }
 
-.selectize-dropdown, .selectize-input, .selectize-input input {
-    color: var(--gray-200);
+.selectize-dropdown,
+.selectize-input,
+.selectize-input input {
+	color: var(--gray-200);
 }
 
-.selectize-input, .selectize-control.single .selectize-input.input-active {
-    background: var(--gray-900);
+.selectize-input,
+.selectize-control.single .selectize-input.input-active {
+	background: var(--gray-900);
 }
 
 .selectize-input {
-    border: 1px solid var(--gray-500);
-    padding: 8px 8px;
-    width: 100%;
-    overflow: hidden;
+	border: 1px solid var(--gray-500);
+	padding: 8px 8px;
+	width: 100%;
+	overflow: hidden;
 }
 
 .selectize-input.full {
-    background-color: var(--gray-900);
+	background-color: var(--gray-900);
 }
 
-.selectize-control.multi .selectize-input>div {
-    background: var(--black);
-    color: var(--white);
-    border: 1px solid var(--gray-900);
+.selectize-control.multi .selectize-input > div {
+	background: var(--black);
+	color: var(--white);
+	border: 1px solid var(--gray-900);
 }
 
-.selectize-control.multi .selectize-input>div.active {
-    background: var(--gray-700);
-    color: var(--white);
-    border: 1px solid var(--gray-500);
+.selectize-control.multi .selectize-input > div.active {
+	background: var(--gray-700);
+	color: var(--white);
+	border: 1px solid var(--gray-500);
 }
 
-.selectize-control.multi .selectize-input.disabled>div, .selectize-control.multi .selectize-input.disabled>div.active {
-    color: var(--white);
-    background: var(--gray-300);
-    border: 1px solid var(--gray-200);
+.selectize-control.multi .selectize-input.disabled > div,
+.selectize-control.multi .selectize-input.disabled > div.active {
+	color: var(--white);
+	background: var(--gray-300);
+	border: 1px solid var(--gray-200);
 }
 
 .selectize-input.dropdown-active::before {
-    background: var(--gray-500);
+	background: var(--gray-500);
 }
 
 .selectize-dropdown {
-    border: 1px solid var(--gray-500);
-    background: var(--gray-900);
+	border: 1px solid var(--gray-500);
+	background: var(--gray-900);
 }
 
 .selectize-dropdown [data-selectable] .highlight {
-    background: rgba(125, 168, 208, 0.2);
+	background: rgba(125, 168, 208, 0.2);
 }
 
 .selectize-dropdown .optgroup-header {
-    color: var(--gray-200);
-    background: var(--gray-900);
+	color: var(--gray-200);
+	background: var(--gray-900);
 }
 
 .selectize-dropdown .active {
-    background-color: var(--gray-700);
-    color: var(--gray-200);
+	background-color: var(--gray-700);
+	color: var(--gray-200);
 }
 
 .selectize-dropdown .active.create {
-    color: var(--gray-200);
+	color: var(--gray-200);
 }
 
 .selectize-dropdown .create {
-    color: var(--gray-400);
+	color: var(--gray-400);
 }
 
 .selectize-control.single .selectize-input:after {
-    border-color: var(--gray-400) transparent transparent transparent;
+	border-color: var(--gray-400) transparent transparent transparent;
 }
 
 .selectize-control.single .selectize-input.dropdown-active:after {
-    border-color: transparent transparent var(--gray-400) transparent;
+	border-color: transparent transparent var(--gray-400) transparent;
 }
 
 .selectize-control .selectize-input.disabled {
-    opacity: 0.5;
-    background-color: var(--gray-900);
+	opacity: 0.5;
+	background-color: var(--gray-900);
 }
 
 .selectize-control.multi .selectize-input.disabled [data-value] {
-    color: var(--gray-600);
+	color: var(--gray-600);
 }
 
-.selectize-control.multi .selectize-input.disabled [data-value], .selectize-control.multi .selectize-input.disabled [data-value] .remove {
-    border-color: var(--gray-500);
+.selectize-control.multi .selectize-input.disabled [data-value],
+.selectize-control.multi .selectize-input.disabled [data-value] .remove {
+	border-color: var(--gray-500);
 }
 
 .selectize-control.multi .selectize-input [data-value] {
-    background-color: var(--gray-700);
+	background-color: var(--gray-700);
 }
 
 .selectize-control.multi .selectize-input [data-value].active {
-    background-color: var(--gray-600);
+	background-color: var(--gray-600);
 }
 
 .selectize-control.single .selectize-input {
-    background-color: var(--dark);
+	background-color: var(--dark);
 }
 
 .selectize-input.focus {
-    background-color: var(--dark);
+	background-color: var(--dark);
 }
 
 .selectize-dropdown .optgroup-header {
-    padding-top: 7px;
-    font-weight: bold;
+	padding-top: 7px;
+	font-weight: bold;
 }
 
 .selectize-dropdown .optgroup::before {
-    border-top: 1px solid var(--gray-600);
+	border-top: 1px solid var(--gray-600);
 }
-
 
 /* TINYMCE DARK MODE by URI */
 
 .tox .tox-tbtn svg {
-    fill: var(--gray-500) !important;
+	fill: var(--gray-500) !important;
 }
 
-.tox-tbtn__select-label, .tox .tox-collection--list .tox-collection__item--active {
-    color: var(--gray-500) !important;
+.tox-tbtn__select-label,
+.tox .tox-collection--list .tox-collection__item--active {
+	color: var(--gray-500) !important;
 }
 
-.tox .tox-tbtn:hover, .tox .tox-tbtn:focus, .tox .tox-tbtn:active, .tox .tox-collection--list .tox-collection__item--active {
-    background-color: var(--gray-800) !important;
+.tox .tox-tbtn:hover,
+.tox .tox-tbtn:focus,
+.tox .tox-tbtn:active,
+.tox .tox-collection--list .tox-collection__item--active {
+	background-color: var(--gray-800) !important;
 }
 
-.mce-content-body, .tox .tox-menu, .tox .tox-statusbar, .tox .tox-toolbar, .tox .tox-toolbar__overflow, .tox .tox-toolbar__primary {
-    background: var(--dark) !important;
-    color: var(--gray-300) !important;
-    border-color: var(--gray-800) !important;
+.mce-content-body,
+.tox .tox-menu,
+.tox .tox-statusbar,
+.tox .tox-toolbar,
+.tox .tox-toolbar__overflow,
+.tox .tox-toolbar__primary {
+	background: var(--dark) !important;
+	color: var(--gray-300) !important;
+	border-color: var(--gray-800) !important;
 }
 
-.tox-tinymce, .tox .tox-statusbar, .tox .tox-toolbar__group:not(:last-of-type), .tox .tox-edit-area {
-    border-color: var(--gray-700) !important;
+.tox-tinymce,
+.tox .tox-statusbar,
+.tox .tox-toolbar__group:not(:last-of-type),
+.tox .tox-edit-area {
+	border-color: var(--gray-700) !important;
 }
-
 
 /****************************************************************
-* SITE CUSTOMISATION: palette, fonts, pattern background
-* Accent #b18cff | content #292929 | text #dde6ed
-* Fonts: Lato (text) and Poppins 600 (headings), loaded via Google Fonts
-* Pattern: /css/img/prism.png
-****************************************************************/
+ * SITE CUSTOMISATION: palette, fonts, pattern background
+ * Accent #b18cff | content #292929 | text #dde6ed
+ * Fonts: Lato (text) and Poppins 600 (headings), loaded via Google Fonts
+ * Pattern: /css/img/prism.png
+ ****************************************************************/
 
 :root {
-	--site-primary: #b18cff;
-	--site-primary-light: #d4c0ff;
+	--site-primary: #2dd5c4;
+	--site-primary-light: #8ce8df;
 	--site-content: #292929;
 	--site-text: #dde6ed;
 	--site-muted: #9aa5ae;
@@ -2799,7 +2860,7 @@ h1 a, h2 a, h3 a, h4 a, h5 a, a.h1, a.h2, a.h3, a.h4, a.h5 { color: var(--gray-6
 /* Base text */
 body {
 	color: var(--site-text);
-	font-family: 'Lato', sans-serif;
+	font-family: "Lato", sans-serif;
 }
 
 ::selection {
@@ -2809,7 +2870,7 @@ body {
 
 /* Pattern behind everything, content sections on top */
 #app {
-	background: #343434 url('images/prism.png') repeat;
+	background: #343434 url("images/prism.png") repeat;
 }
 
 .main-content,
@@ -2818,9 +2879,19 @@ body {
 }
 
 /* Headings: Poppins */
-h1, h2, h3, h4, h5, h6,
-.h1, .h2, .h3, .h4, .h5, .h6 {
-	font-family: 'Poppins', sans-serif;
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6 {
+	font-family: "Poppins", sans-serif;
 	font-weight: 700;
 	color: var(--site-text);
 }
@@ -2831,12 +2902,12 @@ h1, h2, h3, h4, h5, h6,
 .sidebar .sidebar-header,
 .sidebar .sidebar-header a,
 .sidebar .sidebar-section .sidebar-section-header {
-	font-family: 'Poppins', sans-serif;
+	font-family: "Poppins", sans-serif;
 	font-weight: 600;
 }
 
 .sidebar a {
-	font-family: 'Lato', sans-serif;
+	font-family: "Lato", sans-serif;
 }
 
 /* Links */
@@ -2849,12 +2920,24 @@ a:focus {
 	color: var(--site-primary-light);
 }
 
-h1 a, h2 a, h3 a, h4 a, h5 a,
-a.h1, a.h2, a.h3, a.h4, a.h5 {
+h1 a,
+h2 a,
+h3 a,
+h4 a,
+h5 a,
+a.h1,
+a.h2,
+a.h3,
+a.h4,
+a.h5 {
 	color: inherit;
 }
 
-h1 a:hover, h2 a:hover, h3 a:hover, h4 a:hover, h5 a:hover {
+h1 a:hover,
+h2 a:hover,
+h3 a:hover,
+h4 a:hover,
+h5 a:hover {
 	color: var(--site-primary);
 }
 
