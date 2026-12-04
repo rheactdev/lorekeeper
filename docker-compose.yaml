@@ -1,112 +1,112 @@
-
 services:
-    init:
-        build: .
-        user: root
-        restart: "no"
-        entrypoint: ["sh", "-c"]
-        command:
-            - |
-                mkdir -p /mnt/storage /mnt/images
-                cp -an /var/www/html/storage/. /mnt/storage/ || true
-                cp -an /var/www/html/public/images/. /mnt/images/ || true
-                chown -R www-data:www-data /mnt/storage /mnt/images
-        volumes:
-            - /data/media/lorekeeper/storage:/mnt/storage
-            - /data/media/lorekeeper/images:/mnt/images
-        app:
-            build: .
-            restart: unless-stopped
-            ports:
-                - "8095:8080" # NetBird proxy targets this host port
-            volumes:
-                - /data/media/lorekeeper/storage:/var/www/html/storage
-                - /data/media/lorekeeper/images:/var/www/html/public/images
-            depends_on:
-                db:
-                    condition: service_healthy
-                init:
-                    condition: service_completed_successfully
-            environment:
-              APP_NAME: ${APP_NAME:?}
-              APP_ENV: production
-              APP_DEBUG: "false"
-              APP_KEY: ${APP_KEY:?}
-              APP_URL: ${APP_URL:?}
-              DB_CONNECTION: mysql
-              DB_HOST: db
-              DB_PORT: "3306"
-              DB_DATABASE: lorekeeper
-              DB_USERNAME: ${SERVICE_USER_MYSQL}
-              DB_PASSWORD: ${SERVICE_PASSWORD_MYSQL}
-              CONTACT_ADDRESS: ${CONTACT_ADDRESS}
-              DEVIANTART_ACCOUNT: ${DEVIANTART_ACCOUNT}
-              DEVIANTART_CLIENT_ID: ${DEVIANTART_CLIENT_ID}
-              DEVIANTART_CLIENT_SECRET: ${DEVIANTART_CLIENT_SECRET}
-              MAIL_MAILER: smtp
-              MAIL_HOST: ${MAIL_HOST}
-              MAIL_PORT: ${MAIL_PORT:-587}
-              MAIL_USERNAME: ${MAIL_USERNAME}
-              MAIL_PASSWORD: ${MAIL_PASSWORD}
-              MAIL_FROM_ADDRESS: ${MAIL_FROM_ADDRESS}
-              MAIL_FROM_NAME: ${MAIL_FROM_NAME}
-              PHP_UPLOAD_MAX_FILE_SIZE: 20M
-              PHP_POST_MAX_SIZE: 25M
+  init:
+    build: .
+    user: root
+    restart: "no"
+    entrypoint: ["sh", "-c"]
+    command:
+      - |
+        mkdir -p /mnt/storage /mnt/images
+        cp -an /var/www/html/storage/. /mnt/storage/ || true
+        cp -an /var/www/html/public/images/. /mnt/images/ || true
+        chown -R www-data:www-data /mnt/storage /mnt/images
+    volumes:
+      - /data/media/lorekeeper/storage:/mnt/storage
+      - /data/media/lorekeeper/images:/mnt/images
 
-        scheduler:
-            build: .
-            restart: unless-stopped
-            command: ["php", "/var/www/html/artisan", "schedule:work"]
-            stop_signal: SIGTERM
-            healthcheck:
-                test: ["CMD", "healthcheck-schedule"]
-                start_period: 10s
-            volumes:
-                - lk-storage:/var/www/html/storage
-                - lk-images:/var/www/html/public/images
-            depends_on:
-                db:
-                    condition: service_healthy
-                init:
-                    condition: service_completed_successfully
-            environment:
-              APP_NAME: ${APP_NAME:?}
-              APP_ENV: production
-              APP_DEBUG: "false"
-              APP_KEY: ${APP_KEY:?}
-              APP_URL: ${APP_URL:?}
-              DB_CONNECTION: mysql
-              DB_HOST: db
-              DB_PORT: "3306"
-              DB_DATABASE: lorekeeper
-              DB_USERNAME: ${SERVICE_USER_MYSQL}
-              DB_PASSWORD: ${SERVICE_PASSWORD_MYSQL}
-              CONTACT_ADDRESS: ${CONTACT_ADDRESS}
-              DEVIANTART_ACCOUNT: ${DEVIANTART_ACCOUNT}
-              DEVIANTART_CLIENT_ID: ${DEVIANTART_CLIENT_ID}
-              DEVIANTART_CLIENT_SECRET: ${DEVIANTART_CLIENT_SECRET}
-              MAIL_MAILER: smtp
-              MAIL_HOST: ${MAIL_HOST}
-              MAIL_PORT: ${MAIL_PORT:-587}
-              MAIL_USERNAME: ${MAIL_USERNAME}
-              MAIL_PASSWORD: ${MAIL_PASSWORD}
-              MAIL_FROM_ADDRESS: ${MAIL_FROM_ADDRESS}
-              MAIL_FROM_NAME: ${MAIL_FROM_NAME}
-              PHP_UPLOAD_MAX_FILE_SIZE: 20M
-              PHP_POST_MAX_SIZE: 25M
+  app:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8095:8080" # NetBird proxy targets this host port
+    volumes:
+      - /data/media/lorekeeper/storage:/var/www/html/storage
+      - /data/media/lorekeeper/images:/var/www/html/public/images
+    depends_on:
+      db:
+        condition: service_healthy
+      init:
+        condition: service_completed_successfully
+    environment:
+      APP_NAME: ${APP_NAME:?}
+      APP_ENV: production
+      APP_DEBUG: "false"
+      APP_KEY: ${APP_KEY:?}
+      APP_URL: ${APP_URL:?}
+      DB_CONNECTION: mysql
+      DB_HOST: db
+      DB_PORT: "3306"
+      DB_DATABASE: lorekeeper
+      DB_USERNAME: ${SERVICE_USER_MYSQL}
+      DB_PASSWORD: ${SERVICE_PASSWORD_MYSQL}
+      CONTACT_ADDRESS: ${CONTACT_ADDRESS}
+      DEVIANTART_ACCOUNT: ${DEVIANTART_ACCOUNT}
+      DEVIANTART_CLIENT_ID: ${DEVIANTART_CLIENT_ID}
+      DEVIANTART_CLIENT_SECRET: ${DEVIANTART_CLIENT_SECRET}
+      MAIL_MAILER: smtp
+      MAIL_HOST: ${MAIL_HOST}
+      MAIL_PORT: ${MAIL_PORT:-587}
+      MAIL_USERNAME: ${MAIL_USERNAME}
+      MAIL_PASSWORD: ${MAIL_PASSWORD}
+      MAIL_FROM_ADDRESS: ${MAIL_FROM_ADDRESS}
+      MAIL_FROM_NAME: ${MAIL_FROM_NAME}
+      PHP_UPLOAD_MAX_FILE_SIZE: 20M
+      PHP_POST_MAX_SIZE: 25M
 
-        db:
-            image: mysql:8.4
-            restart: unless-stopped
-            environment:
-                MYSQL_DATABASE: lorekeeper
-                MYSQL_USER: ${SERVICE_USER_MYSQL}
-                MYSQL_PASSWORD: ${SERVICE_PASSWORD_MYSQL}
-                MYSQL_ROOT_PASSWORD: ${SERVICE_PASSWORD_MYSQLROOT}
-            volumes:
-                - /data/media/lorekeeper/db:/var/lib/mysql
-            healthcheck:
-                test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1"]
-                interval: 5s
-                timeout: 5s
-                retries: 20
+  scheduler:
+    build: .
+    restart: unless-stopped
+    command: ["php", "/var/www/html/artisan", "schedule:work"]
+    stop_signal: SIGTERM
+    healthcheck:
+      test: ["CMD", "healthcheck-schedule"]
+      start_period: 10s
+    volumes:
+      - /data/media/lorekeeper/storage:/var/www/html/storage
+      - /data/media/lorekeeper/images:/var/www/html/public/images
+    depends_on:
+      db:
+        condition: service_healthy
+      init:
+        condition: service_completed_successfully
+    environment:
+      APP_NAME: ${APP_NAME:?}
+      APP_ENV: production
+      APP_DEBUG: "false"
+      APP_KEY: ${APP_KEY:?}
+      APP_URL: ${APP_URL:?}
+      DB_CONNECTION: mysql
+      DB_HOST: db
+      DB_PORT: "3306"
+      DB_DATABASE: lorekeeper
+      DB_USERNAME: ${SERVICE_USER_MYSQL}
+      DB_PASSWORD: ${SERVICE_PASSWORD_MYSQL}
+      CONTACT_ADDRESS: ${CONTACT_ADDRESS}
+      DEVIANTART_ACCOUNT: ${DEVIANTART_ACCOUNT}
+      DEVIANTART_CLIENT_ID: ${DEVIANTART_CLIENT_ID}
+      DEVIANTART_CLIENT_SECRET: ${DEVIANTART_CLIENT_SECRET}
+      MAIL_MAILER: smtp
+      MAIL_HOST: ${MAIL_HOST}
+      MAIL_PORT: ${MAIL_PORT:-587}
+      MAIL_USERNAME: ${MAIL_USERNAME}
+      MAIL_PASSWORD: ${MAIL_PASSWORD}
+      MAIL_FROM_ADDRESS: ${MAIL_FROM_ADDRESS}
+      MAIL_FROM_NAME: ${MAIL_FROM_NAME}
+      PHP_UPLOAD_MAX_FILE_SIZE: 20M
+      PHP_POST_MAX_SIZE: 25M
+
+  db:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: lorekeeper
+      MYSQL_USER: ${SERVICE_USER_MYSQL}
+      MYSQL_PASSWORD: ${SERVICE_PASSWORD_MYSQL}
+      MYSQL_ROOT_PASSWORD: ${SERVICE_PASSWORD_MYSQLROOT}
+    volumes:
+      - /data/media/lorekeeper/db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
