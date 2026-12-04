@@ -1,11 +1,12 @@
 <!DOCTYPE html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
+
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <?php
-        header("Permissions-Policy: interest-cohort=()");
+    header("Permissions-Policy: interest-cohort=()");
     ?>
 
     <!-- CSRF Token -->
@@ -51,6 +52,9 @@
     <!-- Fonts -->
     <link rel="dns-prefetch" href="//fonts.gstatic.com">
     <link href="https://fonts.googleapis.com/css?family=Nunito" rel="stylesheet" type="text/css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:wght@600&display=swap" rel="stylesheet">
 
     <!-- Styles -->
     <link href="{{ asset('css/app.css') }}" rel="stylesheet">
@@ -73,17 +77,18 @@
     <link href="{{ asset('css/selectize.bootstrap4.css') }}" rel="stylesheet">
 
     @if(file_exists(public_path(). '/css/custom.css'))
-        <link href="{{ asset('css/custom.css') }}" rel="stylesheet">
+    <link href="{{ asset('css/custom.css') }}" rel="stylesheet">
     @endif
 
 </head>
+
 <body>
     <div id="app">
         <div class="site-header-image" id="header" style="background-image: url('{{ asset('images/header.png') }}');"></div>
         @include('layouts._nav')
         @if ( View::hasSection('sidebar') )
-			<div class="site-mobile-header bg-secondary"><a href="#" class="btn btn-sm btn-outline-light" id="mobileMenuButton">Menu <i class="fas fa-caret-right ml-1"></i></a></div>
-		@endif
+        <div class="site-mobile-header bg-secondary"><a href="#" class="btn btn-sm btn-outline-light" id="mobileMenuButton">Menu <i class="fas fa-caret-right ml-1"></i></a></div>
+        @endif
 
         <main class="container-fluid">
             <div class="row">
@@ -94,19 +99,19 @@
                 <div class="main-content col-lg-8 p-4">
                     <div>
                         @if(Auth::check() && !Config::get('lorekeeper.extensions.navbar_news_notif'))
-                            @if(Auth::user()->is_news_unread)
-                                <div class="alert alert-info"><a href="{{ url('news') }}">There is a new news post!</a></div>
-                            @endif
-                            @if(Auth::user()->is_sales_unread)
-                                <div class="alert alert-info"><a href="{{ url('sales') }}">There is a new sales post!</a></div>
-                            @endif
+                        @if(Auth::user()->is_news_unread)
+                        <div class="alert alert-info"><a href="{{ url('news') }}">There is a new news post!</a></div>
+                        @endif
+                        @if(Auth::user()->is_sales_unread)
+                        <div class="alert alert-info"><a href="{{ url('sales') }}">There is a new sales post!</a></div>
+                        @endif
                         @endif
                         @include('flash::message')
                         @yield('content')
                     </div>
 
                     <div class="site-footer mt-4" id="footer">
-                            @include('layouts._footer')
+                        @include('layouts._footer')
                     </div>
                 </div>
             </div>
@@ -130,7 +135,9 @@
         @yield('scripts')
         <script>
             $(function() {
-                $('[data-toggle="tooltip"]').tooltip({html: true});
+                $('[data-toggle="tooltip"]').tooltip({
+                    html: true
+                });
                 $('.cp').colorpicker();
                 tinymce.init({
                     selector: '.wysiwyg',
@@ -144,8 +151,10 @@
                     ],
                     toolbar: 'undo redo | formatselect | bold italic backcolor | alignleft aligncenter alignright alignjustify | bullist numlist outdent indent | link image | spoiler-add spoiler-remove | removeformat | code',
                     content_css: [
-                        '{{ asset('css/app.css') }}',
-                        '{{ asset('css/lorekeeper.css') }}'
+                        '{{ asset('
+                        css / app.css ') }}',
+                        '{{ asset('
+                        css / lorekeeper.css ') }}'
                     ],
                     spoiler_caption: 'Toggle Spoiler',
                     target_list: false
@@ -163,11 +172,12 @@
                 });
 
                 $('.spoiler-text').hide();
-                    $('.spoiler-toggle').click(function(){
-                        $(this).next().toggle();
-                    });
+                $('.spoiler-toggle').click(function() {
+                    $(this).next().toggle();
                 });
+            });
         </script>
     </div>
 </body>
+
 </html>
