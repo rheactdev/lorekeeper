@@ -15,7 +15,7 @@ return [
     'header' => [
         'name' => 'Header Image',
         'description' => 'The header banner displayed at the top of the page. PNG format, default height of 200px. Tiles in both directions.',
-        'filename' => 'header.png'
+        'filename' => 'banner.png'
     ],
     'characters' => [
         'name' => 'Characters Icon',
